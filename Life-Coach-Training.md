@@ -1,0 +1,1 @@
+Life coaches help people from all walks of life by coaching them so that they can accept transitions and strike a balance between work and life. ‘People have all the resources to solve their problems’ – A Life Coach is a person who believes in this, and will tap into the resources of his/her clients, and help them to move forward in life. https://www.noblemanhattanusa.com/
